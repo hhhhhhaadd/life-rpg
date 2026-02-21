@@ -1,0 +1,12 @@
+{
+  "name": "人生RPG面板",
+  "short_name": "RPG面板",
+  "description": "工作、跳舞、健身、考公、做饭 — 记录与成长",
+  "start_url": "./life-rpg-v3.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "zh-CN"
+}
